@@ -1,0 +1,7 @@
+My Personal Blog — Assignment Note
+Rama Ahmed Ali | Student ID: 12506271 | Cybersecurity
+Git Repository: https://github.com/ramaahmad77777777-hub/Rama-Ali
+
+1. Design decision
+The blog uses a dark navy and cyan colour scheme inspired by cybersecurity. The desktop layout places the sidebar on the left because my student ID ends in 1. CSS Grid allows the featured post to span two columns, while Flexbox arranges the navigation and the content of the post cards. On smaller screens, a media query changes the page to one column.
+
